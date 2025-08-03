@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.yourcompany.workforcemgmt.WorkforcemgmtApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-08-03T11:54:01.892Z" hostname="OMPRAKASHKUMAR" time="0.758">
+  <properties/>
+  <testcase name="contextLoads()" classname="com.yourcompany.workforcemgmt.WorkforcemgmtApplicationTests" time="0.758"/>
+  <system-out><![CDATA[17:23:58.479 [Test worker] DEBUG org.springframework.boot.test.context.SpringBootTestContextBootstrapper - Neither @ContextConfiguration nor @ContextHierarchy found for test class [WorkforcemgmtApplicationTests]: using SpringBootContextLoader
+17:23:58.487 [Test worker] DEBUG org.springframework.test.context.support.AbstractContextLoader - Could not detect default resource locations for test class [com.yourcompany.workforcemgmt.WorkforcemgmtApplicationTests]: no resource found for suffixes {-context.xml, Context.groovy}.
+17:23:58.489 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.yourcompany.workforcemgmt.WorkforcemgmtApplicationTests]: WorkforcemgmtApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+17:23:58.529 [Test worker] DEBUG org.springframework.boot.test.context.SpringBootTestContextBootstrapper - Using ContextCustomizers for test class [WorkforcemgmtApplicationTests]: [DisableObservabilityContextCustomizer, PropertyMappingContextCustomizer, Customizer, ExcludeFilterContextCustomizer, DuplicateJsonObjectContextCustomizer, MockitoContextCustomizer, TestRestTemplateContextCustomizer]
+17:23:58.672 [Test worker] DEBUG org.springframework.context.annotation.ClassPathScanningCandidateComponentProvider - Identified candidate component class: file [C:\Users\HP\Downloads\workforcemgmt\workforcemgmt\build\classes\java\main\com\yourcompany\workforcemgmt\WorkforcemgmtApplication.class]
+17:23:58.675 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.yourcompany.workforcemgmt.WorkforcemgmtApplication for test class com.yourcompany.workforcemgmt.WorkforcemgmtApplicationTests
+17:23:58.856 [Test worker] DEBUG org.springframework.test.context.util.TestContextSpringFactoriesUtils - Skipping candidate TestExecutionListener [org.springframework.test.context.transaction.TransactionalTestExecutionListener] due to a missing dependency. Specify custom TestExecutionListener classes or make the default TestExecutionListener classes and their required dependencies available. Offending class: [org/springframework/transaction/interceptor/TransactionAttributeSource]
+17:23:58.859 [Test worker] DEBUG org.springframework.test.context.util.TestContextSpringFactoriesUtils - Skipping candidate TestExecutionListener [org.springframework.test.context.jdbc.SqlScriptsTestExecutionListener] due to a missing dependency. Specify custom TestExecutionListener classes or make the default TestExecutionListener classes and their required dependencies available. Offending class: [org/springframework/transaction/interceptor/TransactionAttribute]
+17:23:58.862 [Test worker] DEBUG org.springframework.boot.test.context.SpringBootTestContextBootstrapper - Using TestExecutionListeners for test class [WorkforcemgmtApplicationTests]: [ServletTestExecutionListener, DirtiesContextBeforeModesTestExecutionListener, ApplicationEventsTestExecutionListener, MockitoTestExecutionListener, DependencyInjectionTestExecutionListener, DirtiesContextTestExecutionListener, EventPublishingTestExecutionListener, RestDocsTestExecutionListener, MockRestServiceServerResetTestExecutionListener, MockMvcPrintOnlyOnFailureTestExecutionListener, WebDriverTestExecutionListener, MockWebServiceServerTestExecutionListener, ResetMocksTestExecutionListener]
+17:23:58.865 [Test worker] DEBUG org.springframework.test.context.support.AbstractDirtiesContextTestExecutionListener - Before test class: class [WorkforcemgmtApplicationTests], class annotated with @DirtiesContext [false] with mode [null]
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.0.4)
+
+2025-08-03T17:23:59.386+05:30  INFO 7632 --- [    Test worker] c.y.w.WorkforcemgmtApplicationTests      : Starting WorkforcemgmtApplicationTests using Java 18.0.2.1 with PID 7632 (started by HP in C:\Users\HP\Downloads\workforcemgmt\workforcemgmt)
+2025-08-03T17:23:59.388+05:30  INFO 7632 --- [    Test worker] c.y.w.WorkforcemgmtApplicationTests      : No active profile set, falling back to 1 default profile: "default"
+2025-08-03T17:24:01.868+05:30  INFO 7632 --- [    Test worker] c.y.w.WorkforcemgmtApplicationTests      : Started WorkforcemgmtApplicationTests in 2.928 seconds (process running for 5.099)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
